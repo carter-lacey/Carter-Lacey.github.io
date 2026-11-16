@@ -3,11 +3,10 @@ let racrYs = [30, 40, 50, 20, 30];
 let startY = 40;
 let yStep = 70;
 let finishX = 560
-
 function setup() {
   createCanvas(600, startY + yStep * racerXs.length);
+  drawRacer (40,50)
 }
-if (keyIsPressed(LEFT_ARROW)) { finishX = finishX - 20 }
 function draw() {
   background(240);
   line(finishX, 0, finishX, height);
@@ -29,5 +28,9 @@ function draw() {
     racerXs.pop()
   }
   if (keyIsDown(DOWN_ARROW)) { racerXs.push() }
+
+}
+ function drawRacer(x,y) {
+   rect (x,y,20,30)
 
 }
