@@ -31,6 +31,7 @@ function draw() {
 
 }
  function drawRacer(x,y) {
+  fill ('red')
    rect (x,y,20,30)
 
 }
