@@ -1,10 +1,33 @@
-h1 {font-weight: 500px;
-font-family: 'Stencil Std, fantasy';
-background-color: lightblue;}
-p {background-color: lightyellow;}
-h2 {background-color: lightblue;}
-h3 {background-color: lightblue;}
-li {background-color: lightyellow;}
+h1 {
+    font-weight: 500px;
+    font-family: 'Stencil Std, fantasy';
+    background-color: lightblue;
+}
 
-img {width: 250px;
-height: 150px;}
+p {
+    background-color: lightyellow;
+}
+
+h2 {
+    background-color: lightblue;
+}
+
+h3 {
+    background-color: lightblue;
+}
+
+li {
+    background-color: lightyellow;
+}
+
+.homepage-images img {
+    width: 650px;
+    height: 150px;
+}
+
+.best-game-images img {
+    width: 200px;
+    height: 300px;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+}
