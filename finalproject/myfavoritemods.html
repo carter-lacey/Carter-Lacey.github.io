@@ -7,9 +7,20 @@
  <link rel= "stylesheet" href= "../style.css" >
  <a href="index.html" > Back to homepage! </a>
  <a href="bestgames.html" > Best Games </a>
- <h1> My favorite mods </h1>
- <h2> Sims 4</h2>
- <h2> Stardew Valley</h2>
- <h2> Don't starve</h2>
- <h2> Hades (first game) </h2>
- <h2> Omori</h2>
+</head>
+<body> 
+<h1> My favorite mods</h1>
+<p> Here are some of my favorite mods and where you can download them from</p>
+<h2> Where to get this mod</h2>
+<label for = "game"> Choose a game:</label>
+<select id=" game" onchange="showmods()"> 
+    <option value = "Stardew Valley" > Stardew Valley</option>
+<option value = "Sims 4" > Sims 4</option>
+</select>
+<div id="recommendations"> </div>
+<h2> My mod refrence list</h2>
+<p id="feedback" ></p>
+<ul id = "modlist"> </ul>
+<button onclick = "copylist ()" > Copy my list ;) </button>
+<script src="script.js"> </script>
+</body>

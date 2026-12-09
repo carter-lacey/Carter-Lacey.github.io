@@ -1,33 +1,59 @@
 h1 {
-    font-weight: 500px;
-    font-family: 'Stencil Std, fantasy';
+    font-weight: 500;
+    font-family:'Stencil Std';
     background-color: lightblue;
-}
+       padding: 10px;
+    border-radius: 8px;
 
+}
+body {background-color: lightyellow; line-height: 1.5; margin: 25px;}
 p {
     background-color: lightyellow;
 }
 
 h2 {
     background-color: lightblue;
+    padding: 8px;
+    border-radius: 8px;
 }
 
 h3 {
     background-color: lightblue;
+       padding: 6px;
+    border-radius: 6px;
+
 }
 
 li {
-    background-color: lightyellow;
+    background-color: rgb(107, 176, 236); 
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
 }
-
+.homepage-images {display: flex;
+     justify-content: center;}
 .homepage-images img {
     width: 650px;
     height: 150px;
+    max-width: 100%;
+
 }
+.best-game-images { display: flex;
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center;}
 
 .best-game-images img {
     width: 200px;
     height: 300px;
-    flex-wrap: wrap;
-    flex-direction: row-reverse;
 }
+nav { display: flex;
+    justify-content: center;
+flex-wrap: wrap;
+gap: 15px; }
+
+nav a { 
+     background-color:  lightblue; 
+ 
+ font-weight: bold;}
+ nav a:hover {background-color: red; color: white;}
