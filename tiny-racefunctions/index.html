@@ -9,5 +9,13 @@
 <body>
    <h1> <Tiny-racefunctions></Tiny-racefunctions></h1>
    <script src = "copy.js"></script>
+       
+    for (let i = 0; i < modList.length; i++) {
+        list.innerHTML += "<li>" + modList[i].name +
+        "-" + modList[i].website +  "<button onclick = 'RemoveMod'(" + i +") > Remove</button></li>";     
+    }
+        }
+        showList ();
+
 </body>
 </html>
