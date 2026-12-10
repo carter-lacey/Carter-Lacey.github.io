@@ -11,37 +11,29 @@ let mods = [
     }
 ];
 let modList = []
-function showmods () {
+
+function showMods () {
+  
     let game = document.getElementById("game").value;
     let area = document.getElementById('recommendations');
     area.innerHTML = "";
     for (let i = 0; i < mods.length; i++) {
         if (mods[i].game === game) {
-            area.innerHTML += createMod (mods[i],i);
+            area.innerHTML += createMod(i);
         }
     }
 }
-function createMod (mod,index) {
-    return `
-    <div class = "mod-card">
-        <h3> ${mod.name}</h3>
-        <p> Available on:${mod.website}</p>
-        <button onclick = "addMod (${index})">
-            Add to refrence list 
-        </button>
-
-
-    </div>
-    `;
+function createMod (i) {
+    return "<p>" + mods[i].name + 
+    "-" + mods[i].website + 
+    "</p><button onclick = 'addMod (" + i +")' >Add </button>";
 }
-function addMod (index) {
-    let mod = mods[index];
-    if (modList.includes (mod)) 
-        { document.getElementById("feedback").textContent =
-            " Ooop This mod is already on your list! ;) ";
+function addMod (i) {
+    if (modList.includes (mods[i])) 
+        { alert("This mod is already on your list sily ;)");
+            
         } else { 
-            modList.push(mod);
-            document.getElementById("feedback").textContent = mod.name = "was added! <3";
+            modList.push(mods[i]);
         
         }
         showList ();
@@ -50,22 +42,16 @@ function addMod (index) {
 function showList () {
     let list = document.getElementById("modList");
     list.innerHTML = "";
+
     for (let i = 0; i < modList.length; i++) {
-        list.innerHTML += `
-        
-        <li> 
-            ${modList[i].name} - ${modList[i].website}
-            <button onclick = "removeMod (${i})">
-            Remove 
-            
-            </button> 
-        </li>
-        `;
+        list.innerHTML += "<li>" + modList[i].name +
+        "-" + modList[i].website + 
+"<button onclick = 'removeMod'(" + i +") > Remove< button></li>";        
     }
 }
-    function removeMod (index) {
-    modList.splice (index,1); 
-     document.getElementById("feedback"). textContent = "Mod removed from your list. :(";
-     { 
-    }}
+        
+
+    function removeMod (i) {
+    modList.splice (i,1); 
      showList ();
+    }
