@@ -14,10 +14,21 @@ let mods = [
         game: "Sims 4",
         website: "Curse Forage"
 
+    },
+    {
+
+       name: "Npc Map locations",
+       game: "Stardew Valley",
+       website: "Nexus Mods"
     }
 ];
 let modList = []
-
+function createMod (i) {
+    return "<p>" + mods[i].name + 
+    "-" + mods[i].website + 
+    "</p><button onclick = 'addMod (" + i +")' >Add </button>";
+}
+        
 function showMods() {
 
     let game = document.getElementById("game").value;
@@ -29,35 +40,40 @@ function showMods() {
         }
     }
 }
-function createMod(i) {
-    return "<p>" + mods[i].name +
-        "-" + mods[i].website +
-        "</p><button onclick = 'addMod (" + i + ")' >Add </button>";
-}
-function addMod(i) {
-    if (modList.includes(mods[i])) {
-        alert("This mod is already on your list sily ;)");
+function showList () {
+    let list = document.getElementById("modList");
+    list.innerHTML = "";
 
-    } else {
-        modList.push(mods[i]);
-     
-
+    for (let i = 0; i < modList.length; i++) {
+        list.innerHTML += "<li>" + modList[i].name +
+        "-" + modList[i].website + 
+"<button onclick = 'removeMod'(" + i +") > Remove</button></li>";        
     }
-    showMods ()
 }
+        
+
+function addMod (i) {
+    if (modList.includes (mods[i])) 
+        { alert("This mod is already on your list sily ;)");
+            
+        } else { 
+            modList.push(mods[i]);
+        
+        }
+        showList ();
+    }
 
 
 
-function RemoveMod(i) { }
+function RemoveMod(i) { 
 if (modList.includes(mods[i])) {
     {
         modList.pop(mods[i]);
 
     }
+}
     showMods ()
     function showList() {
         let list = document.getElementById("modList");
         list.innerHTML = "";
-
-    }
-}
+    }}
