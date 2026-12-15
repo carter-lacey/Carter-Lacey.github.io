@@ -155,8 +155,8 @@ function addMod (i) {
 
 
 
-function RemoveMod() { 
-modList.pop();
+function RemoveMod(i) { 
+modList.splice(i,1);
 showList();
 }
 
