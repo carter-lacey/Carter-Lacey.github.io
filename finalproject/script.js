@@ -1,6 +1,6 @@
 let mods = [
     {
-        name: "Stardew Valley Expanded",
+        name: "Phone it in",
         game: "Stardew Valley",
         website: "Nexus Mods"
     },
@@ -10,7 +10,7 @@ let mods = [
         website: "Curse Forage "
     },
     {
-        name: "Add roomates",
+        name: "More Away Actions",
         game: "Sims 4",
         website: "Curse Forage"
 
@@ -139,16 +139,7 @@ function showMods() {
         }
     }
 }
-function showList () {
-    let list = document.getElementById("modList");
-    list.innerHTML = "";
 
-    for (let i = 0; i < modList.length; i++) {
-        list.innerHTML += "<li>" + modList[i].name +
-        "-" + modList[i].website + 
-"<button onclick = 'removeMod'(" + i +") > Remove</button></li>";        
-    }
-}
         
 
 function addMod (i) {

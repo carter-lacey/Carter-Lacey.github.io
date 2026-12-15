@@ -57,6 +57,3 @@ nav a {
  
  font-weight: bold;}
  nav a:hover {background-color: red; color: white;}
-
- .Game-image-credits { display: flex;
- flex-direction: column;}
